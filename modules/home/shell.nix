@@ -1,23 +1,5 @@
 { config, pkgs, lib, ... }:
 
-let
-  deferPlugins = [
-    {
-      file = "${pkgs.zsh-autosuggestions}/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh";
-    }
-    {
-      file = "${pkgs.zsh-history-substring-search}/share/zsh/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh";
-    }
-    {
-      file = "${pkgs.zsh-fzf-tab}/share/fzf-tab/fzf-tab.plugin.zsh";
-    }
-    {
-      file = "${pkgs.zsh-fast-syntax-highlighting}/share/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh";
-    }
-  ];
-
-  deferLines = lib.concatMapStrings (p: "zsh-defer source ${p.file}\n") deferPlugins;
-in
 {
   programs.zsh = {
     enable = true;
@@ -162,7 +144,12 @@ in
         fi
       ''
 
-      deferLines
+      ''
+        source ${pkgs.zsh-fzf-tab}/share/fzf-tab/fzf-tab.plugin.zsh
+        source ${pkgs.zsh-fast-syntax-highlighting}/share/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh
+        zsh-defer source ${pkgs.zsh-autosuggestions}/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+        zsh-defer source ${pkgs.zsh-history-substring-search}/share/zsh/plugins/zsh-history-substring-search/zsh-history-substring-search.zsh
+      ''
 
       ''
         if (( $+commands[mise] )); then
