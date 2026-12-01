@@ -20,7 +20,7 @@ import tempfile
 import yaml
 
 
-RETIRED = {"commit", "grill-me", "figma", "cloudflare-deploy", "claude-md-improver", "skill-creator"}
+RETIRED = {"grill-me", "figma", "cloudflare-deploy", "claude-md-improver", "skill-creator"}
 DEFINITIONS = ("apm.yml", "apm.lock.yaml")
 
 
@@ -97,8 +97,7 @@ def existing_files(root):
     return {str(p.relative_to(root)) for p in root.rglob("*") if p.is_file() or p.is_symlink()}
 
 
-def sync(home, apm):
-    config = home / ".config/agent-skills"
+def sync(home, apm, config):
     active = home / ".apm"
     skills = home / ".agents/skills"
     state = home / ".local/state/agent-skills"
@@ -143,7 +142,10 @@ def sync(home, apm):
                            check=True, env=dict(os.environ, HOME=str(home)))
             files = inventory(skills, names)
             files = {path: digest for path, digest in files.items() if path not in unowned}
-            for relative, old_hash in previous.get("files", {}).items():
+            # Orca now owns orchestration; relinquish its old ledger entries without unlinking files.
+            old_files = {p: h for p, h in previous.get("files", {}).items()
+                         if not p.startswith("orchestration/") or "orchestration" in names}
+            for relative, old_hash in old_files.items():
                 path = skills / relative
                 if ".." in Path(relative).parts or Path(relative).is_absolute():
                     raise ValueError(f"Invalid ownership path: {relative}")
@@ -153,12 +155,10 @@ def sync(home, apm):
                     else:
                         print(f"Preserved locally modified retired file: {path}", file=sys.stderr)
             if not previous:
-                if "git-commit" not in names and (skills / "commit").exists():
-                    raise ValueError("Refusing to retire commit before git-commit is installed")
                 for name in RETIRED:
                     remove(skills / name)
             # Remove empty retired directories without touching user-owned contents.
-            old_names = {PurePosixPath(p).parts[0] for p in previous.get("files", {})}
+            old_names = {PurePosixPath(p).parts[0] for p in old_files}
             directories = [p for n in old_names - names for p in (skills / n).rglob("*")]
             directories.extend(skills / n for n in old_names - names)
             for path in sorted(directories, key=lambda p: len(p.parts), reverse=True):
@@ -189,10 +189,12 @@ def sync(home, apm):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apm", default="apm", help="APM executable (defaults to mise's PATH)")
+    parser.add_argument("--definitions", type=Path, default=Path.home() / ".config/agent-skills",
+                        help="Directory containing the reviewed apm.yml and apm.lock.yaml")
     args = parser.parse_args()
     try:
         # APM's global deployment containment checks require a canonical home path.
-        sync(Path.home().resolve(), args.apm)
+        sync(Path.home().resolve(), args.apm, args.definitions.resolve())
     except (OSError, ValueError, subprocess.CalledProcessError, yaml.YAMLError) as exc:
         print(f"agent-skills-sync: {exc}", file=sys.stderr)
         return 1

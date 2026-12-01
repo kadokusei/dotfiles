@@ -12,6 +12,7 @@ Nix store. shutil.copy2 preserves that 444 mode, so a plain copy leaves
 
 import importlib.machinery
 import importlib.util
+import json
 import shutil
 import stat
 import sys
@@ -96,6 +97,35 @@ def test_install_definition_survives_stale_readonly_temp():
 
         assert target.read_text() == "new: 1\n"
         assert stat.S_IMODE(target.stat().st_mode) == 0o644
+
+
+def test_sync_relinquishes_orca_without_deleting_its_skill():
+    with tempfile.TemporaryDirectory() as tmp:
+        home = Path(tmp).resolve()
+        config = home / "reviewed"
+        state = home / ".local/state/agent-skills"
+        skills = home / ".agents/skills"
+        config.mkdir(parents=True)
+        state.mkdir(parents=True)
+        (config / "apm.yml").write_text("targets: [codex]\n")
+        (config / "apm.lock.yaml").write_text(
+            "dependencies:\n- deployed_files: [.agents/skills/kept/SKILL.md]\n"
+        )
+        owned = {}
+        for name in ("kept", "orchestration", "retired"):
+            file = skills / name / "SKILL.md"
+            file.parent.mkdir(parents=True)
+            file.write_text(name)
+            owned[f"{name}/SKILL.md"] = mod.fingerprint(file)
+        ledger = state / "installed.json"
+        ledger.write_text(json.dumps({"files": owned}))
+
+        mod.sync(home, "true", config)
+
+        orca = skills / "orchestration/SKILL.md"
+        assert orca.is_file() and orca.read_text() == "orchestration"
+        assert not (skills / "retired").exists()
+        assert set(json.loads(ledger.read_text())["files"]) == {"kept/SKILL.md"}
 
 
 def main():

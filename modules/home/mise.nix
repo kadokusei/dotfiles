@@ -5,7 +5,7 @@
   # 安定 CLI は packages.nix (nix) へ移行済み。変更はレポ編集 + switch で反映する。
   xdg.configFile."mise/config.toml".text = ''
     [tools]
-    apm = "0.35.1"
+    apm = "0.39.2"
     cargo-binstall = "1.27.0"
     go = "1.27.4"
     "go:golang.org/x/tools/gopls" = "0.24.0"

@@ -11,19 +11,15 @@ dependencies:
     - openai/skills/skills/.curated/security-ownership-map
     - openai/skills/skills/.curated/security-threat-model
     - openai/skills/skills/.curated/sentry
-    - openai/skills/skills/.curated/yeet
     - shadcn/improve/skills/improve
     - github/gh-stack/skills/gh-stack
-    - modem-dev/hunk/packages/hunk/skills/hunk-review
+    - modem-dev/hunk/packages/hunk/skills/hunk-review#6734751d07968da0d541d7e182c5cc94c7a6b16e
     - mattpocock/skills/skills/engineering/grill-with-docs
     - mattpocock/skills/skills/productivity/grilling
-    - mattpocock/skills/skills/engineering/improve-codebase-architecture
     - mattpocock/skills/skills/engineering/tdd
-    - mattpocock/skills/skills/engineering/domain-modeling
+    - mattpocock/skills/skills/engineering/domain-modeling#5863806dd4e15c63174bee4e7515a4256792ecfa
     - mattpocock/skills/skills/engineering/codebase-design
-    - github/awesome-copilot/skills/git-commit
     - upstash/context7/skills/find-docs
     - ayghri/i-have-adhd/skills/i-have-adhd
     - nanaism/yomiyasu
     - gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
-    - stablyai/orca/skills/orchestration

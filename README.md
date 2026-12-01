@@ -104,6 +104,7 @@ Codex / OMP / Claude Code で共有する agent skills は APM で管理して�
 
 switch 時に `agent-skills-sync` が実行され、`~/.apm/` 環境に自動同期されます。
 スキルの追加・更新・削除手順は `AGENTS.md` の「Agent skills (APM)」を参照してください。
+`orca-cli` と `orchestration` は APM の管理対象外です。これらは [Orca のスキル更新機能](https://orca.dev/docs/cli/skills)で更新します。
 
 ## CI / 依存関係の更新
 

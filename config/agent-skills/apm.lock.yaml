@@ -1,58 +1,58 @@
-lockfile_version: '1'
-apm_version: 0.35.1
+lockfile_version: '4'
+apm_version: 0.39.2
+manifest_targets:
+- codex
 dependencies:
 - repo_url: ayghri/i-have-adhd
   name: i-have-adhd
   host: github.com
-  resolved_commit: 1ecea1993b7fce257ffbd686c070948b5e07eda6
+  resolved_commit: e2b7b78789e132c286d11f104dcb2bb7038bd403
   version: unknown
   virtual_path: skills/i-have-adhd
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/i-have-adhd
+  - .agents/skills/i-have-adhd/LICENSE
   - .agents/skills/i-have-adhd/SKILL.md
   - .agents/skills/i-have-adhd/agents/gemini.toml
   - .agents/skills/i-have-adhd/agents/openai.yaml
   deployed_file_hashes:
+    .agents/skills/i-have-adhd/LICENSE: sha256:8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c
     .agents/skills/i-have-adhd/SKILL.md: sha256:88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3
     .agents/skills/i-have-adhd/agents/gemini.toml: sha256:5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62
     .agents/skills/i-have-adhd/agents/openai.yaml: sha256:2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f
-  content_hash: sha256:9eabae642eff3104ecd1be7a1f28881bb84548ffe28159481e684bf2e69c1d71
-- repo_url: github/awesome-copilot
-  name: git-commit
-  host: github.com
-  resolved_commit: 6e4f57d9948aedee684709adb668ea1a9fb5f197
-  version: unknown
-  virtual_path: skills/git-commit
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/git-commit
-  - .agents/skills/git-commit/SKILL.md
-  deployed_file_hashes:
-    .agents/skills/git-commit/SKILL.md: sha256:a95bb7e996516a1c73df745b0598ba650d7161eb1da559712e8fabb5dacb7c5c
-  content_hash: sha256:8f5a47c99951ec09853abf3231c76f48caac5d6b84ea912dd4997e6996885c0b
+  content_hash: sha256:cdec75e9122909b8a2787f011d192820d3daaccd655173c624cf81d90e4f1b65
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c
 - repo_url: github/gh-stack
   name: gh-stack
   host: github.com
-  resolved_commit: bd0a32504f9ae9f795875a9e6bb90ff7408fda08
+  resolved_commit: 80b6d6e910cc1b7eaa26b961d7721ade21084fed
   version: unknown
   virtual_path: skills/gh-stack
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/gh-stack
+  - .agents/skills/gh-stack/LICENSE
   - .agents/skills/gh-stack/SKILL.md
   - .agents/skills/gh-stack/references/commands.md
   - .agents/skills/gh-stack/references/stack-design.md
   - .agents/skills/gh-stack/references/troubleshooting.md
   deployed_file_hashes:
+    .agents/skills/gh-stack/LICENSE: sha256:2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7
     .agents/skills/gh-stack/SKILL.md: sha256:909ca0dc20d644f8ce2d1a5e0c266d71aa93d2ecac366e505d14d1e8e45795dd
     .agents/skills/gh-stack/references/commands.md: sha256:f10d076868780913dc5f1ea26333dbdfc91c1a3c41e45fbc6a24fd6cba0b6929
     .agents/skills/gh-stack/references/stack-design.md: sha256:4a61e3065ce61a5d129a30f5dcbebe73bfde250e34c382277facdc31d2c4e5ce
     .agents/skills/gh-stack/references/troubleshooting.md: sha256:1a85094e2398f0d28b4e861f2af6e5a81e0553a0f44ddb51eb3dc6585b48e7f3
-  content_hash: sha256:83c1b8adac9beaaaa8647df0b83c6e45eb9096cf79fffe28542d6eea4b8455de
+  content_hash: sha256:3918cf119d2ab4c7a8d5e2e7b8dcb8f7bcdc67d94eabb41677b32fa8f924ca49
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7
 - repo_url: k16shikano/fd287c3133457c4fd8f5601d34aa817d
   name: japanese-tech-writing
   host: gist.github.com
@@ -64,11 +64,11 @@ dependencies:
   - .agents/skills/fd287c3133457c4fd8f5601d34aa817d/SKILL.md
   deployed_file_hashes:
     .agents/skills/fd287c3133457c4fd8f5601d34aa817d/SKILL.md: sha256:ad350e0e6f5630fd94d8ab98a6aee194053b0096fdc944c23e271d6dfa09ee68
-  content_hash: sha256:9ddea7db32f38a243da9ff3c08f19fa1f4eb39f9cc27f3a966842cfb323376f3
+  content_hash: sha256:9ab4ebef4f2911953f4edc581369b41f7642c6cf9bac87096c4aacb50aa92fc4
 - repo_url: mattpocock/skills
   name: codebase-design
   host: github.com
-  resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+  resolved_commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
   version: unknown
   virtual_path: skills/engineering/codebase-design
   is_virtual: true
@@ -77,18 +77,25 @@ dependencies:
   - .agents/skills/codebase-design
   - .agents/skills/codebase-design/DEEPENING.md
   - .agents/skills/codebase-design/DESIGN-IT-TWICE.md
+  - .agents/skills/codebase-design/LICENSE
   - .agents/skills/codebase-design/SKILL.md
   - .agents/skills/codebase-design/agents/openai.yaml
   deployed_file_hashes:
     .agents/skills/codebase-design/DEEPENING.md: sha256:f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1
     .agents/skills/codebase-design/DESIGN-IT-TWICE.md: sha256:c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a
+    .agents/skills/codebase-design/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/codebase-design/SKILL.md: sha256:2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2
     .agents/skills/codebase-design/agents/openai.yaml: sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f
-  content_hash: sha256:667012327c54634ddc0fea22ccdf5d43c797b97038a6d4aadc09de29d50d0185
+  content_hash: sha256:0eece2d6148eede9eebea3989944ea6215b809204352ca82a3a83203b79b78b4
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
 - repo_url: mattpocock/skills
   name: domain-modeling
   host: github.com
   resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+  resolved_ref: 5863806dd4e15c63174bee4e7515a4256792ecfa
   version: unknown
   virtual_path: skills/engineering/domain-modeling
   is_virtual: true
@@ -97,103 +104,116 @@ dependencies:
   - .agents/skills/domain-modeling
   - .agents/skills/domain-modeling/ADR-FORMAT.md
   - .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
+  - .agents/skills/domain-modeling/LICENSE
   - .agents/skills/domain-modeling/SKILL.md
   - .agents/skills/domain-modeling/agents/openai.yaml
   deployed_file_hashes:
     .agents/skills/domain-modeling/ADR-FORMAT.md: sha256:944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0
     .agents/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
+    .agents/skills/domain-modeling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/domain-modeling/SKILL.md: sha256:7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3
     .agents/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
-  content_hash: sha256:467f5e92529c2a4637440dce99841814b0864a8528714188ec91b78d900df540
+  content_hash: sha256:ab7acbca5aaf6e976caef1ccd1c14bac9459702f5b8e9d6d96e5a8ca8e3c7ee9
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
 - repo_url: mattpocock/skills
   name: grill-with-docs
   host: github.com
-  resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+  resolved_commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
   version: unknown
   virtual_path: skills/engineering/grill-with-docs
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/grill-with-docs
+  - .agents/skills/grill-with-docs/LICENSE
   - .agents/skills/grill-with-docs/SKILL.md
   - .agents/skills/grill-with-docs/agents/openai.yaml
   deployed_file_hashes:
+    .agents/skills/grill-with-docs/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/grill-with-docs/SKILL.md: sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe
     .agents/skills/grill-with-docs/agents/openai.yaml: sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9
-  content_hash: sha256:9e8f732b806727978f1ad8d2fb9ce4467da68f7482d63c4bb5a73f2b1a0c797c
-- repo_url: mattpocock/skills
-  name: improve-codebase-architecture
-  host: github.com
-  resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
-  version: unknown
-  virtual_path: skills/engineering/improve-codebase-architecture
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/improve-codebase-architecture
-  - .agents/skills/improve-codebase-architecture/HTML-REPORT.md
-  - .agents/skills/improve-codebase-architecture/SKILL.md
-  - .agents/skills/improve-codebase-architecture/agents/openai.yaml
-  deployed_file_hashes:
-    .agents/skills/improve-codebase-architecture/HTML-REPORT.md: sha256:581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528
-    .agents/skills/improve-codebase-architecture/SKILL.md: sha256:35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6
-    .agents/skills/improve-codebase-architecture/agents/openai.yaml: sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1
-  content_hash: sha256:499043a54914592b8d40160e0ecae3787452869aed4fce50c3e574c1926329d8
+  content_hash: sha256:8973c3d9463fc9dd708adc36a0f97b01aab4ae7d6a0217c2aa0f0a7ef206b83c
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
 - repo_url: mattpocock/skills
   name: tdd
   host: github.com
-  resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+  resolved_commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
   version: unknown
   virtual_path: skills/engineering/tdd
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/tdd
+  - .agents/skills/tdd/LICENSE
   - .agents/skills/tdd/SKILL.md
   - .agents/skills/tdd/agents/openai.yaml
   - .agents/skills/tdd/mocking.md
   - .agents/skills/tdd/tests.md
   deployed_file_hashes:
+    .agents/skills/tdd/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/tdd/SKILL.md: sha256:5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0
     .agents/skills/tdd/agents/openai.yaml: sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b
     .agents/skills/tdd/mocking.md: sha256:3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef
     .agents/skills/tdd/tests.md: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
-  content_hash: sha256:ef3cbb31aa8b1f8a3f9b6a042c230dc9312019e84cdc6337f60890f177fd5764
+  content_hash: sha256:cb510a538834fd446bae7cff1e6e46c4b625524d162bfc56c6d64486115a48e3
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
 - repo_url: mattpocock/skills
   name: grilling
   host: github.com
-  resolved_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+  resolved_commit: fe3b143d813e0d9f0b22531e4e4c5f239745d643
   version: unknown
   virtual_path: skills/productivity/grilling
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/grilling
+  - .agents/skills/grilling/LICENSE
   - .agents/skills/grilling/SKILL.md
   - .agents/skills/grilling/agents/openai.yaml
   deployed_file_hashes:
+    .agents/skills/grilling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .agents/skills/grilling/SKILL.md: sha256:a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2
     .agents/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
-  content_hash: sha256:823f08ad33368a9626991e6782f7ae14b958e39ef8503f6bdb3b98a58d237a58
+  content_hash: sha256:e0e4918ef2675bf3bc0e48fa83c40446cd961c107afdf435cbc2daa774cb0efe
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
 - repo_url: modem-dev/hunk
   name: hunk-review
   host: github.com
   resolved_commit: 6734751d07968da0d541d7e182c5cc94c7a6b16e
+  resolved_ref: 6734751d07968da0d541d7e182c5cc94c7a6b16e
   version: unknown
   virtual_path: packages/hunk/skills/hunk-review
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/hunk-review
+  - .agents/skills/hunk-review/LICENSE
   - .agents/skills/hunk-review/SKILL.md
   deployed_file_hashes:
+    .agents/skills/hunk-review/LICENSE: sha256:83fee01b5d874e1a0f57be868acdb90167b15963cebc2c9b9b75a27af063f3e6
     .agents/skills/hunk-review/SKILL.md: sha256:b193a828f295569b3bcfbaf23b0bd5c4b87f7d0252641b868f033a91d6df884e
-  content_hash: sha256:c33d74a2afe8860bca65f3ac1180fea9f4a0eb0930e6ee5864dc39a1778241f9
+  content_hash: sha256:41981a3cdcd62fe3fdad47c788ef64c8dc5b013769669bdef9c1440225498071
+  carried_licenses:
+  - path: LICENSE
+    source: packages/hunk/LICENSE
+    hash: sha256:83fee01b5d874e1a0f57be868acdb90167b15963cebc2c9b9b75a27af063f3e6
 - repo_url: nanaism/yomiyasu
   name: yomiyasu
   host: github.com
-  resolved_commit: db78b9bc5e868549b517a037df7a4d1c93edac23
-  version: 3.1.0
+  resolved_commit: 3979c750b5e1fe9892bd47bb354f0fb51d534ff2
+  version: 3.4.1
   package_type: marketplace_plugin
   deployed_files:
   - .agents/skills/yomiyasu
@@ -241,11 +261,11 @@ dependencies:
   - .agents/skills/yomiyasu/scripts/yomiyasu_lint.py
   deployed_file_hashes:
     .agents/skills/yomiyasu/LICENSE: sha256:79d802f15bc8caf67f1a83c1bdbe214ccb41a0a0275f9046b329b89c65ee1fca
-    .agents/skills/yomiyasu/SKILL.md: sha256:34f2611aa021f4496ff4555ef1b29a67670c411d137aaeb269e9ba9ab2b73877
+    .agents/skills/yomiyasu/SKILL.md: sha256:e12341e6a5ca956be2589cfcd5fa5675913add02ddd168c5d5cd04f0b22fb709
     .agents/skills/yomiyasu/UNICODE-LICENSE.txt: sha256:e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96
     .agents/skills/yomiyasu/assets/algo-artis.png: sha256:57c7c204d43d0e2873e3b61221db3ac4ba75a7ce29271a6deaeb3bd09f26fdec
-    .agents/skills/yomiyasu/references/audience.md: sha256:fedae4ffbcd808ea2a3900b1dfccdfaed7cfbb74e2b5b1ca3f82966826d6b60c
-    .agents/skills/yomiyasu/references/calques.md: sha256:11d342cf90d24e20b12a9ecac66951a957fd930832c8b6cbdfb567cb9f5f01b0
+    .agents/skills/yomiyasu/references/audience.md: sha256:451a18af660be00065b89cf2c977711cc8c30b02a05643172fda758a083b7038
+    .agents/skills/yomiyasu/references/calques.md: sha256:6a2f7b4980d6fe58c0f191f91046f75ae5cfb97a6b4626e7efd07276a213635b
     .agents/skills/yomiyasu/references/doc-types/article.md: sha256:e5009c496b4b4ac8974c16f2f15b0f8ce93620863dfe721803b01138db845716
     .agents/skills/yomiyasu/references/doc-types/essay.md: sha256:fd8b888d3599747040c416df696ab39b9d9b962ce19a9229544b691ef43742af
     .agents/skills/yomiyasu/references/doc-types/formal.md: sha256:6b4121d4e57d52fb60fb428770a4504c53e1fb06c3fa20e57a1fcd56ce933141
@@ -258,7 +278,7 @@ dependencies:
     .agents/skills/yomiyasu/references/doc-types/promo.md: sha256:06f8f3a39547985fc74a70c3717596070401b9d3db5fc93e3b10f76f9b6656e4
     .agents/skills/yomiyasu/references/doc-types/proposal.md: sha256:2a8d8a557b33f2df51aedeed02ba5bb8ed623fcde55f6a42ff4b477920853731
     .agents/skills/yomiyasu/references/doc-types/script.md: sha256:41bc1c8ebb9f5fea7c18b70b18a3e8ee86073e38f85d62d4ad00ae0719acb49a
-    .agents/skills/yomiyasu/references/doc-types/slides.md: sha256:9bd9dac1e4886ebdc23cefc46d68ec1eeb06b98442eff1b34f992b5997d6213d
+    .agents/skills/yomiyasu/references/doc-types/slides.md: sha256:fb175cf4cc8205e25991758be816350bd28f95b5b26e7be74134e25b02e66a20
     .agents/skills/yomiyasu/references/domains/business.md: sha256:b68dbdf15d0145462794ba638c795cc9f13be9fe4d59e7dedafa945da6689aa3
     .agents/skills/yomiyasu/references/domains/essay.md: sha256:5dccd1810c1b99b87e4bd27538240c32406be64280a4c6ee8be1ef9521eb3694
     .agents/skills/yomiyasu/references/domains/tech.md: sha256:a45800b3fea46b45456ad00b8607f5ef347ede53d6a51f65826e1423f47d634a
@@ -268,21 +288,21 @@ dependencies:
     .agents/skills/yomiyasu/references/lists/fact-gaps.txt: sha256:c78da500dcddc76978fecd1a7a9f3318d9feabf0db78387a41662a4545e6964f
     .agents/skills/yomiyasu/references/lists/feelings.txt: sha256:37b6779b3ef8cf91260379b21d6b721bda362542a5702affd99d550879539e82
     .agents/skills/yomiyasu/references/lists/hedges.txt: sha256:ed666036f63f4705d2c129d3fd30e971018d50732bbef2c18081412a61ccd771
-    .agents/skills/yomiyasu/references/lists/intensifiers.txt: sha256:65d9189ebebaf8f9cb2aad2c04be3d0ccf53c4d6782affe16bcd8078054d3c83
+    .agents/skills/yomiyasu/references/lists/intensifiers.txt: sha256:b10e9fb077e76cd5a93ec6e27df943a03a3a08b4cf8dd5bd72910d0266e23fdb
     .agents/skills/yomiyasu/references/lists/katakana-terms.txt: sha256:47c686e6a7a94590a97fa9e052b3dee9171dfc8a5f25da727111428cda978e2d
     .agents/skills/yomiyasu/references/lists/nominalization.txt: sha256:cfe31060efc6d165c30b1619ab574ec405312a80bfb00387efc6557911614be0
     .agents/skills/yomiyasu/references/lists/renyo-nouns.txt: sha256:0642b6ba40e4707af4715463d7433c0215087a8e068b00e7894b73e89365997a
     .agents/skills/yomiyasu/references/lists/thin-evaluation.txt: sha256:b2cf6a8e1fc424d1bcac15e2aa2045a98ec77a002e2830692922a8f97ee406e4
-    .agents/skills/yomiyasu/references/persona.md: sha256:88f9490473acd3c51116556fbc9c06d95bbf003236fc9ef54cf94446cef7e191
+    .agents/skills/yomiyasu/references/persona.md: sha256:2e8f83550d1ee55066a8c83c594d1a2f34e87b910fb1fc1c67c30839e8bbb21f
     .agents/skills/yomiyasu/references/rephrase-test.md: sha256:1086593de2fbcbcc577ca68c155d441f9fbe3bb72a229340cb639b4538207304
-    .agents/skills/yomiyasu/references/review-points.md: sha256:ec1f7ff6bdf0095db2b3f683e7acee6cc62d203975c28de9e6d515ff37caa0f5
-    .agents/skills/yomiyasu/references/slop-catalog.md: sha256:cdf2cef3f62ba8b75a02bc56b5ae8d2f69a9fac257b5c8fc56637adb3827bf97
-    .agents/skills/yomiyasu/scripts/markdown_visibility.py: sha256:c8d410c5379c00c4bb94fc06d3a5a3fee118ac6b0cf7e6b81b4d452d5e912e60
-    .agents/skills/yomiyasu/scripts/yomiyasu_check.py: sha256:4355847c6cc8b8f08e7541c7f04add5eb4e0ef7b9e0176e6a069bfa8b9679ca8
-    .agents/skills/yomiyasu/scripts/yomiyasu_diff.py: sha256:25e5e1db015297a9cbf0642482091b8c6f47b5c8b5f03dcc8b565a0ab5aecaba
-    .agents/skills/yomiyasu/scripts/yomiyasu_hook.py: sha256:2b5611ae6075af3046100197f438874727480859bcc9c11ee4845ce952c172ee
-    .agents/skills/yomiyasu/scripts/yomiyasu_lint.py: sha256:bde745c46242ab0a923503bbe5488178f2b503e972498112e46df2ec79559767
-  content_hash: sha256:694df4ed0c947f04c19cf169d13d7201e7bea09d0e3d8d0dbcc85420c3aed7ca
+    .agents/skills/yomiyasu/references/review-points.md: sha256:fb187881f99ad3e0a945b1e011597299b8af7ca6af7da78071c459cc13ea87ea
+    .agents/skills/yomiyasu/references/slop-catalog.md: sha256:25b38064d9d192d63bf1b5552df291608cf12534d675c4f7ee0a6ccf9d11fb00
+    .agents/skills/yomiyasu/scripts/markdown_visibility.py: sha256:94d64b9e09386842b750944f6eb553ca0a0034cbc96be992a576d00ff985e27f
+    .agents/skills/yomiyasu/scripts/yomiyasu_check.py: sha256:49b5a3492a6d1ac98085e8e34a5a0df6b813b9109159fe145004e7baee135844
+    .agents/skills/yomiyasu/scripts/yomiyasu_diff.py: sha256:275625a234f8b00b7dfcddb5084dd1a629a0d0213df02c348420987fd3c54ab1
+    .agents/skills/yomiyasu/scripts/yomiyasu_hook.py: sha256:9ae600e4f04db0435c39830f65752f727e2db31918a2eaa005129015f0d9b854
+    .agents/skills/yomiyasu/scripts/yomiyasu_lint.py: sha256:d536a6d2256c559e60ab4ca237eb9f6ac34f277e5b5c284bd5640b9c39171b53
+  content_hash: sha256:01227c0d5f97adef090512ae96f69bc7e619a157f72d47ff2460fe3640351974
   declared_license: MIT
 - repo_url: openai/skills
   name: gh-address-comments
@@ -307,7 +327,7 @@ dependencies:
     .agents/skills/gh-address-comments/assets/github-small.svg: sha256:ee05e92d373d4d84f4612af3c1090ef67698d421bbe30896a4ed5a00cb86a069
     .agents/skills/gh-address-comments/assets/github.png: sha256:d55a9baa41798d8b5108e3058df3a5bda09914ea9fd73b49929cc38a8832424f
     .agents/skills/gh-address-comments/scripts/fetch_comments.py: sha256:d7bc64f6b26f7482f9ca9dd7c923a5b8b20e1ef13491ae2d9052cd208a7c1ad1
-  content_hash: sha256:068d34fb59cb97a39aea3de1708877b6a01210d02fa7eda5e74fc8277ed52916
+  content_hash: sha256:9bf17217b3b2e5c3a72fedcccd07a361b1aa893bba52810a598a93ab11ae8386
 - repo_url: openai/skills
   name: gh-fix-ci
   host: github.com
@@ -331,7 +351,7 @@ dependencies:
     .agents/skills/gh-fix-ci/assets/github-small.svg: sha256:ee05e92d373d4d84f4612af3c1090ef67698d421bbe30896a4ed5a00cb86a069
     .agents/skills/gh-fix-ci/assets/github.png: sha256:d55a9baa41798d8b5108e3058df3a5bda09914ea9fd73b49929cc38a8832424f
     .agents/skills/gh-fix-ci/scripts/inspect_pr_checks.py: sha256:9459e5b03f86785d184a83e5cd8d621b832e918ec04158a2962d867785812c6c
-  content_hash: sha256:02b4d97e4bd91e342e3ec3efa06b7871097d6a64e8398f4ed5b69c64d8d902fb
+  content_hash: sha256:7a978956a9f9842ead2bf9dfd98dcde1f35fda7cfe365534ffe0027b83828710
 - repo_url: openai/skills
   name: playwright
   host: github.com
@@ -361,7 +381,7 @@ dependencies:
     .agents/skills/playwright/references/cli.md: sha256:7c069a8206ba20b9ddbdc42436b04de30bb3aa4a825ba98680757ee62e954900
     .agents/skills/playwright/references/workflows.md: sha256:a2b5835a00ebee3906c146adf7f764f7718ea3f89a8702d86eaa135dfe0fc8c2
     .agents/skills/playwright/scripts/playwright_cli.sh: sha256:aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5
-  content_hash: sha256:619e0a585c148c00a2d33b73888797294d1db0d34401f70cb09014b13c8eee0a
+  content_hash: sha256:ac89e7f90ceefef75f8abfc555fccb4e77ca684ec3044c224e7d92e6f1a6edfc
 - repo_url: openai/skills
   name: security-best-practices
   host: github.com
@@ -399,7 +419,7 @@ dependencies:
     .agents/skills/security-best-practices/references/python-django-web-server-security.md: sha256:4fb69b5d45f10e588d1a8c35cdc5f59e18910f6b46a93e2d342d90f286f8dfd2
     .agents/skills/security-best-practices/references/python-fastapi-web-server-security.md: sha256:7383c7f4fc271190b05e562ada7e825982a2c76b6c79a9f95a1da7687b65a616
     .agents/skills/security-best-practices/references/python-flask-web-server-security.md: sha256:9606d69190c04c167fdeac57e61297547a57b0542fd89dede36f355970446929
-  content_hash: sha256:7bd6c2cc8083d90f5d5489c80887ed5399e167d3e7323c7f294035e1e586b689
+  content_hash: sha256:933332c0f2cb95adaa2eb2a464b8c923b59531d62352b33b27855d4d283ab649
 - repo_url: openai/skills
   name: security-ownership-map
   host: github.com
@@ -427,7 +447,7 @@ dependencies:
     .agents/skills/security-ownership-map/scripts/community_maintainers.py: sha256:95adec5458cc85b41d0ae7965b0a17e4e8eaa6aaab274459324580d9a91cc3cc
     .agents/skills/security-ownership-map/scripts/query_ownership.py: sha256:0f8d1a1ac3ef807a9b66939a8cdfd02564f4cda018489a3664d37f8c3a7b1b93
     .agents/skills/security-ownership-map/scripts/run_ownership_map.py: sha256:362b547d6133659eb5c4fe889b8b930bea790f31e412f3198671baae09eec692
-  content_hash: sha256:6eaca3bbadae6a91413fa2d682f6556c93aa4f45ea80a110fb08a4c3deae7feb
+  content_hash: sha256:23827194fe8520e4d816c2bdebea6b48d712ed81bffcc3aeaf4513f49a235cbc
 - repo_url: openai/skills
   name: security-threat-model
   host: github.com
@@ -449,7 +469,7 @@ dependencies:
     .agents/skills/security-threat-model/agents/openai.yaml: sha256:3319b59736312abceca614e341c0e59cae47263e3b58a22b2b5ddf1e5fc8c227
     .agents/skills/security-threat-model/references/prompt-template.md: sha256:81a59aa3fb3ac3a739d6a26ab38e4015965f215581ee54becef21a2b121ec29b
     .agents/skills/security-threat-model/references/security-controls-and-assets.md: sha256:d536cfa9acad2523dc39134bcf33b9566c29dd9a57b407cbc9901637230c6b98
-  content_hash: sha256:a262f878637565892051aa945c88e8748e743896c20925b59c5c2d7d79e061a7
+  content_hash: sha256:15f10244f53ac207f33a33ae6a6440854a911b56fab6d8d883e81206546d8f0e
 - repo_url: openai/skills
   name: sentry
   host: github.com
@@ -471,29 +491,7 @@ dependencies:
     .agents/skills/sentry/agents/openai.yaml: sha256:c7ed57441b9a1e3f4caa19da4d90d432a65cd398c4f361b47dbf9408be0e065f
     .agents/skills/sentry/assets/sentry-small.svg: sha256:f1de8efc906c03b583b4d74560b003175c8a3d9ea5950d891ce3142fec11ca99
     .agents/skills/sentry/assets/sentry.png: sha256:b61e0534635a275cf56f7dad26ac7cc36504b7bd9a60c95791d6e72634129fb1
-  content_hash: sha256:ee9bf4029079e696d9b757b2ab83fd0d2f5597aaf54df4a5fe524ec08d02e6bd
-- repo_url: openai/skills
-  name: yeet
-  host: github.com
-  resolved_commit: 49f948faa9258a0c61caceaf225e179651397431
-  version: unknown
-  virtual_path: skills/.curated/yeet
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/yeet
-  - .agents/skills/yeet/LICENSE.txt
-  - .agents/skills/yeet/SKILL.md
-  - .agents/skills/yeet/agents/openai.yaml
-  - .agents/skills/yeet/assets/yeet-small.svg
-  - .agents/skills/yeet/assets/yeet.png
-  deployed_file_hashes:
-    .agents/skills/yeet/LICENSE.txt: sha256:4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9
-    .agents/skills/yeet/SKILL.md: sha256:4829d4909081e1abf91507fb581e6f566ce7064001892414f32191895b08a595
-    .agents/skills/yeet/agents/openai.yaml: sha256:6f0a463b53232932ad70aec529e25fad9d54312de0bd29d64a38bb14a4e748de
-    .agents/skills/yeet/assets/yeet-small.svg: sha256:e4b365d5389b8772e9bad36ad7a37d8333436fa961bb98c8d77b8fbf4e9dbc3b
-    .agents/skills/yeet/assets/yeet.png: sha256:6b5448b6c5b3480ca7511f983fa81ced59e6b9c664332bc559ea0d323fc06ab8
-  content_hash: sha256:7f8e201eb4043e13b3fa4ae5bf7dced1c1dcc2af78a95674c4bc6fe018a211e1
+  content_hash: sha256:55ca3482a007826e7c21bd50d2341bcd7d6afc11f5f3280efad5f5a9ca75f41e
 - repo_url: shadcn/improve
   name: improve
   host: github.com
@@ -504,50 +502,48 @@ dependencies:
   package_type: claude_skill
   deployed_files:
   - .agents/skills/improve
+  - .agents/skills/improve/LICENSE.md
   - .agents/skills/improve/SKILL.md
   - .agents/skills/improve/references/audit-playbook.md
   - .agents/skills/improve/references/closing-the-loop.md
   - .agents/skills/improve/references/plan-template.md
   deployed_file_hashes:
+    .agents/skills/improve/LICENSE.md: sha256:00ff8408e93e2ecc4d90c0edeabdf434100c3aff50acc5d330e17eccd4a3faa5
     .agents/skills/improve/SKILL.md: sha256:1599aa29e9b16424cb767779efac53fa56e3f38be92dff4ac587393a1ad5070a
     .agents/skills/improve/references/audit-playbook.md: sha256:587c1b927070f3c28139ad95ac34cc21a7da32618cfeb966cb774e58a865d4c8
     .agents/skills/improve/references/closing-the-loop.md: sha256:5d526bb378e1783bbeb68d7af527776cbe98cde27a1aeccbd13e818e5b73b454
     .agents/skills/improve/references/plan-template.md: sha256:7be76dd3c29442288fa7cee4432fc6e95c2fdbf748c9b356344bf647c5f8722e
-  content_hash: sha256:b4768ee5c11cd620dee9b8c5c29bae56ae625e44f061807863088d70a3afa621
-- repo_url: stablyai/orca
-  name: orchestration
-  host: github.com
-  resolved_commit: fe675f36dc7ca857a462a2e46799588f7e6519bb
-  version: unknown
-  virtual_path: skills/orchestration
-  is_virtual: true
-  package_type: claude_skill
-  deployed_files:
-  - .agents/skills/orchestration
-  - .agents/skills/orchestration/SKILL.md
-  deployed_file_hashes:
-    .agents/skills/orchestration/SKILL.md: sha256:e3d5282234db8a2817ed7c5c660d07851ad509d9e3625d5b42a1641ca5a771e6
-  content_hash: sha256:a237694aa27b56efc5ca6f8c56bc5baec74945ef5d719b269472075608bce026
+  content_hash: sha256:cbe34548fca9b7af82d09ad4e4991c63d51eff5717abd089c31b6c27b0fc3d33
+  carried_licenses:
+  - path: LICENSE.md
+    source: LICENSE.md
+    hash: sha256:00ff8408e93e2ecc4d90c0edeabdf434100c3aff50acc5d330e17eccd4a3faa5
 - repo_url: upstash/context7
   name: find-docs
   host: github.com
-  resolved_commit: c5e26f6919055d29b8d3ead20500eb06e8036295
+  resolved_commit: 4bd22b292aa48f37fb5789a36b4575bbc5cedf48
   version: unknown
   virtual_path: skills/find-docs
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/find-docs
+  - .agents/skills/find-docs/LICENSE
   - .agents/skills/find-docs/SKILL.md
   deployed_file_hashes:
-    .agents/skills/find-docs/SKILL.md: sha256:b0164a76b50937f80cda62a010c003514a06db8ff32e0ecfa99fbe5844afbe3a
-  content_hash: sha256:001a2a6137510cdffcc235f8571746d4636b5baaa315e6ca33ad2a169d05fa20
+    .agents/skills/find-docs/LICENSE: sha256:85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c
+    .agents/skills/find-docs/SKILL.md: sha256:1688dcf1e2a16ed362a430415236085786a650b342f985d17caadadb6d2487d3
+  content_hash: sha256:d31fb5b3d4d8f94f2ba46cfa101f4fb2dbe91b6dfed25c0bac9b0ff572b33a38
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c
 deployments:
 - kind: project-relative
   target: codex
   value: .agents/skills/codebase-design
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/codebase-design
   active_owner: mattpocock/skills/skills/engineering/codebase-design
@@ -556,7 +552,7 @@ deployments:
   target: codex
   value: .agents/skills/codebase-design/DEEPENING.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/codebase-design
   active_owner: mattpocock/skills/skills/engineering/codebase-design
@@ -565,16 +561,25 @@ deployments:
   target: codex
   value: .agents/skills/codebase-design/DESIGN-IT-TWICE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/codebase-design
   active_owner: mattpocock/skills/skills/engineering/codebase-design
   content_hash: sha256:c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a
 - kind: project-relative
   target: codex
+  value: .agents/skills/codebase-design/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - mattpocock/skills/skills/engineering/codebase-design
+  active_owner: mattpocock/skills/skills/engineering/codebase-design
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: codex
   value: .agents/skills/codebase-design/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/codebase-design
   active_owner: mattpocock/skills/skills/engineering/codebase-design
@@ -583,7 +588,7 @@ deployments:
   target: codex
   value: .agents/skills/codebase-design/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/codebase-design
   active_owner: mattpocock/skills/skills/engineering/codebase-design
@@ -592,7 +597,7 @@ deployments:
   target: codex
   value: .agents/skills/domain-modeling
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/domain-modeling
   active_owner: mattpocock/skills/skills/engineering/domain-modeling
@@ -601,7 +606,7 @@ deployments:
   target: codex
   value: .agents/skills/domain-modeling/ADR-FORMAT.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/domain-modeling
   active_owner: mattpocock/skills/skills/engineering/domain-modeling
@@ -610,16 +615,25 @@ deployments:
   target: codex
   value: .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/domain-modeling
   active_owner: mattpocock/skills/skills/engineering/domain-modeling
   content_hash: sha256:21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801
 - kind: project-relative
   target: codex
+  value: .agents/skills/domain-modeling/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: codex
   value: .agents/skills/domain-modeling/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/domain-modeling
   active_owner: mattpocock/skills/skills/engineering/domain-modeling
@@ -628,7 +642,7 @@ deployments:
   target: codex
   value: .agents/skills/domain-modeling/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/domain-modeling
   active_owner: mattpocock/skills/skills/engineering/domain-modeling
@@ -637,7 +651,7 @@ deployments:
   target: codex
   value: .agents/skills/fd287c3133457c4fd8f5601d34aa817d
   runtime: null
-  scope: project
+  scope: user
   owners:
   - gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
   active_owner: gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
@@ -646,7 +660,7 @@ deployments:
   target: codex
   value: .agents/skills/fd287c3133457c4fd8f5601d34aa817d/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
   active_owner: gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d
@@ -655,25 +669,34 @@ deployments:
   target: codex
   value: .agents/skills/find-docs
   runtime: null
-  scope: project
+  scope: user
   owners:
   - upstash/context7/skills/find-docs
   active_owner: upstash/context7/skills/find-docs
   content_hash: null
 - kind: project-relative
   target: codex
-  value: .agents/skills/find-docs/SKILL.md
+  value: .agents/skills/find-docs/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - upstash/context7/skills/find-docs
   active_owner: upstash/context7/skills/find-docs
-  content_hash: sha256:b0164a76b50937f80cda62a010c003514a06db8ff32e0ecfa99fbe5844afbe3a
+  content_hash: sha256:85cfb556dc2b22b55d2565674fcdaac82f3f2f6b7a928d27003132721bb6736c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/find-docs/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - upstash/context7/skills/find-docs
+  active_owner: upstash/context7/skills/find-docs
+  content_hash: sha256:1688dcf1e2a16ed362a430415236085786a650b342f985d17caadadb6d2487d3
 - kind: project-relative
   target: codex
   value: .agents/skills/gh-address-comments
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -682,7 +705,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -691,7 +714,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -700,7 +723,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -709,7 +732,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/assets/github-small.svg
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -718,7 +741,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/assets/github.png
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -727,7 +750,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-address-comments/scripts/fetch_comments.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-address-comments
   active_owner: openai/skills/skills/.curated/gh-address-comments
@@ -736,7 +759,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -745,7 +768,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -754,7 +777,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -763,7 +786,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -772,7 +795,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/assets/github-small.svg
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -781,7 +804,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/assets/github.png
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -790,7 +813,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-fix-ci/scripts/inspect_pr_checks.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/gh-fix-ci
   active_owner: openai/skills/skills/.curated/gh-fix-ci
@@ -799,16 +822,25 @@ deployments:
   target: codex
   value: .agents/skills/gh-stack
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/gh-stack/skills/gh-stack
   active_owner: github/gh-stack/skills/gh-stack
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/gh-stack/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - github/gh-stack/skills/gh-stack
+  active_owner: github/gh-stack/skills/gh-stack
+  content_hash: sha256:2510b446bc1f0cf9702453075d20cd88631e20e5642658edb7325d9c1eb534f7
+- kind: project-relative
+  target: codex
   value: .agents/skills/gh-stack/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/gh-stack/skills/gh-stack
   active_owner: github/gh-stack/skills/gh-stack
@@ -817,7 +849,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-stack/references/commands.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/gh-stack/skills/gh-stack
   active_owner: github/gh-stack/skills/gh-stack
@@ -826,7 +858,7 @@ deployments:
   target: codex
   value: .agents/skills/gh-stack/references/stack-design.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/gh-stack/skills/gh-stack
   active_owner: github/gh-stack/skills/gh-stack
@@ -835,43 +867,34 @@ deployments:
   target: codex
   value: .agents/skills/gh-stack/references/troubleshooting.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/gh-stack/skills/gh-stack
   active_owner: github/gh-stack/skills/gh-stack
   content_hash: sha256:1a85094e2398f0d28b4e861f2af6e5a81e0553a0f44ddb51eb3dc6585b48e7f3
 - kind: project-relative
   target: codex
-  value: .agents/skills/git-commit
-  runtime: null
-  scope: project
-  owners:
-  - github/awesome-copilot/skills/git-commit
-  active_owner: github/awesome-copilot/skills/git-commit
-  content_hash: null
-- kind: project-relative
-  target: codex
-  value: .agents/skills/git-commit/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - github/awesome-copilot/skills/git-commit
-  active_owner: github/awesome-copilot/skills/git-commit
-  content_hash: sha256:a95bb7e996516a1c73df745b0598ba650d7161eb1da559712e8fabb5dacb7c5c
-- kind: project-relative
-  target: codex
   value: .agents/skills/grill-with-docs
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/grill-with-docs
   active_owner: mattpocock/skills/skills/engineering/grill-with-docs
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/grill-with-docs/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - mattpocock/skills/skills/engineering/grill-with-docs
+  active_owner: mattpocock/skills/skills/engineering/grill-with-docs
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: codex
   value: .agents/skills/grill-with-docs/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/grill-with-docs
   active_owner: mattpocock/skills/skills/engineering/grill-with-docs
@@ -880,7 +903,7 @@ deployments:
   target: codex
   value: .agents/skills/grill-with-docs/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/grill-with-docs
   active_owner: mattpocock/skills/skills/engineering/grill-with-docs
@@ -889,16 +912,25 @@ deployments:
   target: codex
   value: .agents/skills/grilling
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/grilling/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - mattpocock/skills/skills/productivity/grilling
+  active_owner: mattpocock/skills/skills/productivity/grilling
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: codex
   value: .agents/skills/grilling/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -907,7 +939,7 @@ deployments:
   target: codex
   value: .agents/skills/grilling/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -916,16 +948,25 @@ deployments:
   target: codex
   value: .agents/skills/hunk-review
   runtime: null
-  scope: project
+  scope: user
   owners:
   - modem-dev/hunk/packages/hunk/skills/hunk-review
   active_owner: modem-dev/hunk/packages/hunk/skills/hunk-review
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/hunk-review/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - modem-dev/hunk/packages/hunk/skills/hunk-review
+  active_owner: modem-dev/hunk/packages/hunk/skills/hunk-review
+  content_hash: sha256:83fee01b5d874e1a0f57be868acdb90167b15963cebc2c9b9b75a27af063f3e6
+- kind: project-relative
+  target: codex
   value: .agents/skills/hunk-review/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - modem-dev/hunk/packages/hunk/skills/hunk-review
   active_owner: modem-dev/hunk/packages/hunk/skills/hunk-review
@@ -934,16 +975,25 @@ deployments:
   target: codex
   value: .agents/skills/i-have-adhd
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ayghri/i-have-adhd/skills/i-have-adhd
   active_owner: ayghri/i-have-adhd/skills/i-have-adhd
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/i-have-adhd/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - ayghri/i-have-adhd/skills/i-have-adhd
+  active_owner: ayghri/i-have-adhd/skills/i-have-adhd
+  content_hash: sha256:8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c
+- kind: project-relative
+  target: codex
   value: .agents/skills/i-have-adhd/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ayghri/i-have-adhd/skills/i-have-adhd
   active_owner: ayghri/i-have-adhd/skills/i-have-adhd
@@ -952,7 +1002,7 @@ deployments:
   target: codex
   value: .agents/skills/i-have-adhd/agents/gemini.toml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ayghri/i-have-adhd/skills/i-have-adhd
   active_owner: ayghri/i-have-adhd/skills/i-have-adhd
@@ -961,7 +1011,7 @@ deployments:
   target: codex
   value: .agents/skills/i-have-adhd/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ayghri/i-have-adhd/skills/i-have-adhd
   active_owner: ayghri/i-have-adhd/skills/i-have-adhd
@@ -970,52 +1020,25 @@ deployments:
   target: codex
   value: .agents/skills/improve
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
   content_hash: null
 - kind: project-relative
   target: codex
-  value: .agents/skills/improve-codebase-architecture
+  value: .agents/skills/improve/LICENSE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
-  - mattpocock/skills/skills/engineering/improve-codebase-architecture
-  active_owner: mattpocock/skills/skills/engineering/improve-codebase-architecture
-  content_hash: null
-- kind: project-relative
-  target: codex
-  value: .agents/skills/improve-codebase-architecture/HTML-REPORT.md
-  runtime: null
-  scope: project
-  owners:
-  - mattpocock/skills/skills/engineering/improve-codebase-architecture
-  active_owner: mattpocock/skills/skills/engineering/improve-codebase-architecture
-  content_hash: sha256:581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528
-- kind: project-relative
-  target: codex
-  value: .agents/skills/improve-codebase-architecture/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - mattpocock/skills/skills/engineering/improve-codebase-architecture
-  active_owner: mattpocock/skills/skills/engineering/improve-codebase-architecture
-  content_hash: sha256:35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6
-- kind: project-relative
-  target: codex
-  value: .agents/skills/improve-codebase-architecture/agents/openai.yaml
-  runtime: null
-  scope: project
-  owners:
-  - mattpocock/skills/skills/engineering/improve-codebase-architecture
-  active_owner: mattpocock/skills/skills/engineering/improve-codebase-architecture
-  content_hash: sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1
+  - shadcn/improve/skills/improve
+  active_owner: shadcn/improve/skills/improve
+  content_hash: sha256:00ff8408e93e2ecc4d90c0edeabdf434100c3aff50acc5d330e17eccd4a3faa5
 - kind: project-relative
   target: codex
   value: .agents/skills/improve/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1024,7 +1047,7 @@ deployments:
   target: codex
   value: .agents/skills/improve/references/audit-playbook.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1033,7 +1056,7 @@ deployments:
   target: codex
   value: .agents/skills/improve/references/closing-the-loop.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1042,34 +1065,16 @@ deployments:
   target: codex
   value: .agents/skills/improve/references/plan-template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
   content_hash: sha256:7be76dd3c29442288fa7cee4432fc6e95c2fdbf748c9b356344bf647c5f8722e
 - kind: project-relative
   target: codex
-  value: .agents/skills/orchestration
-  runtime: null
-  scope: project
-  owners:
-  - stablyai/orca/skills/orchestration
-  active_owner: stablyai/orca/skills/orchestration
-  content_hash: null
-- kind: project-relative
-  target: codex
-  value: .agents/skills/orchestration/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - stablyai/orca/skills/orchestration
-  active_owner: stablyai/orca/skills/orchestration
-  content_hash: sha256:e3d5282234db8a2817ed7c5c660d07851ad509d9e3625d5b42a1641ca5a771e6
-- kind: project-relative
-  target: codex
   value: .agents/skills/playwright
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1078,7 +1083,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1087,7 +1092,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/NOTICE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1096,7 +1101,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1105,7 +1110,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1114,7 +1119,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/assets/playwright-small.svg
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1123,7 +1128,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/assets/playwright.png
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1132,7 +1137,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/references/cli.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1141,7 +1146,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/references/workflows.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1150,7 +1155,7 @@ deployments:
   target: codex
   value: .agents/skills/playwright/scripts/playwright_cli.sh
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/playwright
   active_owner: openai/skills/skills/.curated/playwright
@@ -1159,7 +1164,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1168,7 +1173,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1177,7 +1182,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1186,7 +1191,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1195,7 +1200,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/golang-general-backend-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1204,7 +1209,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-express-web-server-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1213,7 +1218,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-general-web-frontend-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1222,7 +1227,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-jquery-web-frontend-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1231,7 +1236,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-typescript-nextjs-web-server-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1240,7 +1245,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-typescript-react-web-frontend-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1249,7 +1254,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/javascript-typescript-vue-web-frontend-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1258,7 +1263,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/python-django-web-server-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1267,7 +1272,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/python-fastapi-web-server-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1276,7 +1281,7 @@ deployments:
   target: codex
   value: .agents/skills/security-best-practices/references/python-flask-web-server-security.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-best-practices
   active_owner: openai/skills/skills/.curated/security-best-practices
@@ -1285,7 +1290,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1294,7 +1299,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1303,7 +1308,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1312,7 +1317,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1321,7 +1326,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/references/neo4j-import.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1330,7 +1335,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/scripts/build_ownership_map.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1339,7 +1344,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/scripts/community_maintainers.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1348,7 +1353,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/scripts/query_ownership.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1357,7 +1362,7 @@ deployments:
   target: codex
   value: .agents/skills/security-ownership-map/scripts/run_ownership_map.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-ownership-map
   active_owner: openai/skills/skills/.curated/security-ownership-map
@@ -1366,7 +1371,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1375,7 +1380,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1384,7 +1389,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1393,7 +1398,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1402,7 +1407,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model/references/prompt-template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1411,7 +1416,7 @@ deployments:
   target: codex
   value: .agents/skills/security-threat-model/references/security-controls-and-assets.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/security-threat-model
   active_owner: openai/skills/skills/.curated/security-threat-model
@@ -1420,7 +1425,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1429,7 +1434,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1438,7 +1443,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1447,7 +1452,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1456,7 +1461,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry/assets/sentry-small.svg
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1465,7 +1470,7 @@ deployments:
   target: codex
   value: .agents/skills/sentry/assets/sentry.png
   runtime: null
-  scope: project
+  scope: user
   owners:
   - openai/skills/skills/.curated/sentry
   active_owner: openai/skills/skills/.curated/sentry
@@ -1474,16 +1479,25 @@ deployments:
   target: codex
   value: .agents/skills/tdd
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/tdd
   active_owner: mattpocock/skills/skills/engineering/tdd
   content_hash: null
 - kind: project-relative
   target: codex
+  value: .agents/skills/tdd/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - mattpocock/skills/skills/engineering/tdd
+  active_owner: mattpocock/skills/skills/engineering/tdd
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: codex
   value: .agents/skills/tdd/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/tdd
   active_owner: mattpocock/skills/skills/engineering/tdd
@@ -1492,7 +1506,7 @@ deployments:
   target: codex
   value: .agents/skills/tdd/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/tdd
   active_owner: mattpocock/skills/skills/engineering/tdd
@@ -1501,7 +1515,7 @@ deployments:
   target: codex
   value: .agents/skills/tdd/mocking.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/tdd
   active_owner: mattpocock/skills/skills/engineering/tdd
@@ -1510,70 +1524,16 @@ deployments:
   target: codex
   value: .agents/skills/tdd/tests.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/engineering/tdd
   active_owner: mattpocock/skills/skills/engineering/tdd
   content_hash: sha256:859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a
 - kind: project-relative
   target: codex
-  value: .agents/skills/yeet
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: null
-- kind: project-relative
-  target: codex
-  value: .agents/skills/yeet/LICENSE.txt
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: sha256:4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9
-- kind: project-relative
-  target: codex
-  value: .agents/skills/yeet/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: sha256:4829d4909081e1abf91507fb581e6f566ce7064001892414f32191895b08a595
-- kind: project-relative
-  target: codex
-  value: .agents/skills/yeet/agents/openai.yaml
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: sha256:6f0a463b53232932ad70aec529e25fad9d54312de0bd29d64a38bb14a4e748de
-- kind: project-relative
-  target: codex
-  value: .agents/skills/yeet/assets/yeet-small.svg
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: sha256:e4b365d5389b8772e9bad36ad7a37d8333436fa961bb98c8d77b8fbf4e9dbc3b
-- kind: project-relative
-  target: codex
-  value: .agents/skills/yeet/assets/yeet.png
-  runtime: null
-  scope: project
-  owners:
-  - openai/skills/skills/.curated/yeet
-  active_owner: openai/skills/skills/.curated/yeet
-  content_hash: sha256:6b5448b6c5b3480ca7511f983fa81ced59e6b9c664332bc559ea0d323fc06ab8
-- kind: project-relative
-  target: codex
   value: .agents/skills/yomiyasu
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1582,7 +1542,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1591,16 +1551,16 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:34f2611aa021f4496ff4555ef1b29a67670c411d137aaeb269e9ba9ab2b73877
+  content_hash: sha256:e12341e6a5ca956be2589cfcd5fa5675913add02ddd168c5d5cd04f0b22fb709
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/UNICODE-LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1609,7 +1569,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/assets/algo-artis.png
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1618,25 +1578,25 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/audience.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:fedae4ffbcd808ea2a3900b1dfccdfaed7cfbb74e2b5b1ca3f82966826d6b60c
+  content_hash: sha256:451a18af660be00065b89cf2c977711cc8c30b02a05643172fda758a083b7038
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/calques.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:11d342cf90d24e20b12a9ecac66951a957fd930832c8b6cbdfb567cb9f5f01b0
+  content_hash: sha256:6a2f7b4980d6fe58c0f191f91046f75ae5cfb97a6b4626e7efd07276a213635b
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/article.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1645,7 +1605,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/essay.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1654,7 +1614,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/formal.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1663,7 +1623,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/incident.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1672,7 +1632,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/mail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1681,7 +1641,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/manual.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1690,7 +1650,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/minutes.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1699,7 +1659,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/paper.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1708,7 +1668,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/pr.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1717,7 +1677,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/promo.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1726,7 +1686,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/proposal.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1735,7 +1695,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/script.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1744,16 +1704,16 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/doc-types/slides.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:9bd9dac1e4886ebdc23cefc46d68ec1eeb06b98442eff1b34f992b5997d6213d
+  content_hash: sha256:fb175cf4cc8205e25991758be816350bd28f95b5b26e7be74134e25b02e66a20
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/domains/business.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1762,7 +1722,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/domains/essay.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1771,7 +1731,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/domains/tech.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1780,7 +1740,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/fact-recovery-details.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1789,7 +1749,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/fact-recovery.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1798,7 +1758,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/gemini-syntax.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1807,7 +1767,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/fact-gaps.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1816,7 +1776,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/feelings.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1825,7 +1785,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/hedges.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1834,16 +1794,16 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/intensifiers.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:65d9189ebebaf8f9cb2aad2c04be3d0ccf53c4d6782affe16bcd8078054d3c83
+  content_hash: sha256:b10e9fb077e76cd5a93ec6e27df943a03a3a08b4cf8dd5bd72910d0266e23fdb
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/lists/katakana-terms.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1852,7 +1812,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/nominalization.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1861,7 +1821,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/renyo-nouns.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1870,7 +1830,7 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/lists/thin-evaluation.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1879,16 +1839,16 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/persona.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:88f9490473acd3c51116556fbc9c06d95bbf003236fc9ef54cf94446cef7e191
+  content_hash: sha256:2e8f83550d1ee55066a8c83c594d1a2f34e87b910fb1fc1c67c30839e8bbb21f
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/rephrase-test.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
@@ -1897,62 +1857,62 @@ deployments:
   target: codex
   value: .agents/skills/yomiyasu/references/review-points.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:ec1f7ff6bdf0095db2b3f683e7acee6cc62d203975c28de9e6d515ff37caa0f5
+  content_hash: sha256:fb187881f99ad3e0a945b1e011597299b8af7ca6af7da78071c459cc13ea87ea
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/references/slop-catalog.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:cdf2cef3f62ba8b75a02bc56b5ae8d2f69a9fac257b5c8fc56637adb3827bf97
+  content_hash: sha256:25b38064d9d192d63bf1b5552df291608cf12534d675c4f7ee0a6ccf9d11fb00
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/scripts/markdown_visibility.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:c8d410c5379c00c4bb94fc06d3a5a3fee118ac6b0cf7e6b81b4d452d5e912e60
+  content_hash: sha256:94d64b9e09386842b750944f6eb553ca0a0034cbc96be992a576d00ff985e27f
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/scripts/yomiyasu_check.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:4355847c6cc8b8f08e7541c7f04add5eb4e0ef7b9e0176e6a069bfa8b9679ca8
+  content_hash: sha256:49b5a3492a6d1ac98085e8e34a5a0df6b813b9109159fe145004e7baee135844
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/scripts/yomiyasu_diff.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:25e5e1db015297a9cbf0642482091b8c6f47b5c8b5f03dcc8b565a0ab5aecaba
+  content_hash: sha256:275625a234f8b00b7dfcddb5084dd1a629a0d0213df02c348420987fd3c54ab1
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/scripts/yomiyasu_hook.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:2b5611ae6075af3046100197f438874727480859bcc9c11ee4845ce952c172ee
+  content_hash: sha256:9ae600e4f04db0435c39830f65752f727e2db31918a2eaa005129015f0d9b854
 - kind: project-relative
   target: codex
   value: .agents/skills/yomiyasu/scripts/yomiyasu_lint.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - nanaism/yomiyasu
   active_owner: nanaism/yomiyasu
-  content_hash: sha256:bde745c46242ab0a923503bbe5488178f2b503e972498112e46df2ec79559767
+  content_hash: sha256:d536a6d2256c559e60ab4ca237eb9f6ac34f277e5b5c284bd5640b9c39171b53
