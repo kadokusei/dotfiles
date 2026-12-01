@@ -163,9 +163,17 @@
     ];
   };
 
-  # ログインシェル全般(hm-session-vars.sh)に効く標準のエディタ設定。
-  # zsh は .zprofile 経由で継承し、zsh 以外の文脈でも参照される
+  home.file.".bash_profile".text = ''
+    if [ -r ~/.profile ]; then . ~/.profile; fi
+    . ~/.bashrc
+  '';
+  home.file.".bashrc".text = ''
+    . "${config.home.sessionVariablesPackage}/etc/profile.d/hm-session-vars.sh"
+  '';
+
   home.sessionVariables = {
+    DO_NOT_TRACK = "1";
+    OTEL_SDK_DISABLED = "true";
     EDITOR = "vim";
     VISUAL = "vim";
   };
