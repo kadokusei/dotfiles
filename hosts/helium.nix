@@ -16,7 +16,6 @@
     "vivaldi"
     "vlc"
     "adobe-creative-cloud"
-    "adguard"
     "android-platform-tools"
     "orbstack"
   ];
