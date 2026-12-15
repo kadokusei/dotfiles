@@ -18,6 +18,7 @@
     "adobe-creative-cloud"
     "android-platform-tools"
     "orbstack"
+    "mullvad-vpn"
   ];
 
   home-manager.users.readabi1ity = {
