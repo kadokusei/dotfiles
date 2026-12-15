@@ -22,7 +22,9 @@
 
   outputs = { self, nixpkgs, nix-darwin, home-manager, sops-nix }:
     let
+      miseModule = { nixpkgs.overlays = [ (import ./overlays/mise.nix) ]; };
       sharedHmModules = [
+        miseModule
         ./modules/home
         sops-nix.homeManagerModules.sops
       ];
@@ -31,6 +33,7 @@
       darwinConfigurations."helium" = nix-darwin.lib.darwinSystem {
         system = "aarch64-darwin";
         modules = [
+          miseModule
           ./modules/darwin/default.nix
           ./hosts/helium.nix
           home-manager.darwinModules.home-manager
@@ -47,11 +50,12 @@
       darwinConfigurations."70-42660" = nix-darwin.lib.darwinSystem {
         system = "aarch64-darwin";
         modules = [
+          miseModule
           ./modules/darwin/default.nix
           ./hosts/70-42660.nix
           home-manager.darwinModules.home-manager
           {
-            home-manager.sharedModules = [ sops-nix.homeManagerModules.sops ];
+            home-manager.sharedModules = [ miseModule sops-nix.homeManagerModules.sops ];
             home-manager.backupFileExtension = "hm-backup";
           }
         ];

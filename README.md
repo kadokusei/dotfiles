@@ -110,3 +110,4 @@ switch 時に `agent-skills-sync` が実行され、`~/.apm/` 環境に自動同
 
 - **CI**: GitHub Actions（`.github/workflows/check.yml`）で macOS (nix-darwin) および Linux (Home Manager) のビルドを検証します。
 - **Flake lock 更新**: Renovate GitHub App（`.github/renovate.json`）が定期的に `flake.lock` の一括更新 PR を作成します。
+- **mise 本体の更新**: Nix で [公式リリース](https://github.com/jdx/mise/releases)のバイナリを導入します。Renovate が `overlays/mise.nix` の安定版タグと macOS・Linux 用の SHA-256 をまとめて更新する PR を作成します。マージ後、各端末で switch を実行してください。
