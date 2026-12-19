@@ -26,7 +26,7 @@ let
 in
 {
   mise = {
-    aarch64-darwin = release "macos-arm64" "v2026.12.10" "45d5e43764a2382a7e8eb32341d38b5d1fd7269eb3208ded959fdf02a6c06c50";
-    x86_64-linux = release "linux-x64-musl" "v2026.12.10" "00f2ca162da3c37aca3a479d23251f3e89710200827ba223d743405d0426a93f";
+    aarch64-darwin = release "macos-arm64" "v2026.12.12" "18c6c6064fad8fb9c5c76f9c03f76c78e57aecbfd35d58cf1115bc5b69177188";
+    x86_64-linux = release "linux-x64-musl" "v2026.12.12" "c5aa34194e0c71f0b6d405f7a1582dfac14026a53289a97757e10e670577411a";
   }.${prev.stdenv.hostPlatform.system};
 }
