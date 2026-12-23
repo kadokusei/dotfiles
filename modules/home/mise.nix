@@ -5,24 +5,24 @@
   # 安定 CLI は packages.nix (nix) へ移行済み。変更はレポ編集 + switch で反映する。
   xdg.configFile."mise/config.toml".text = ''
     [tools]
-    apm = "0.39.2"
-    cargo-binstall = "1.27.0"
-    go = "1.27.4"
-    "go:golang.org/x/tools/gopls" = "0.24.0"
+    apm = "1.0.0"
+    cargo-binstall = "1.31.0"
+    go = "1.27.5"
+    "go:golang.org/x/tools/gopls" = "0.25.0"
     node = "lts"
-    "npm:sentry" = "0.49.0"
-    pnpm = "12.18.0"
+    "npm:sentry" = "4.9.0"
+    pnpm = "12.30.1"
     rust = "stable"
-    uv = "0.13.7"
-    bun = "1.4.4"
-    "aqua:DataDog/pup" = "2.4.4"
+    uv = "0.14.0"
+    bun = "1.5.0"
+    "aqua:DataDog/pup" = "3.2.8"
     "aqua:anthropics/claude-code" = { version = "latest", minimum_release_age = "6h" }
     "aqua:openai/codex" = { version = "latest", minimum_release_age = "6h" }
     "aqua:google-antigravity/antigravity-cli" = { version = "latest", minimum_release_age = "6h" }
     "github:can1357/oh-my-pi" = { version = "latest", minimum_release_age = "6h" }
     "aqua:earendil-works/pi" = { version = "latest", minimum_release_age = "6h" }
     "pipx:headroom-ai" = {
-        version = "0.44.0",
+        version = "0.46.0",
         extras = ["all"],
         uvx_args = "--python 3.13"
     }
