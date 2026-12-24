@@ -26,11 +26,6 @@
         extras = ["all"],
         uvx_args = "--python 3.13"
     }
-
-    [shell_alias]
-    codex = "headroom wrap codex"
-    claude = "headroom wrap claude"
-    omp = "headroom wrap omp"
   '';
 
   home.activation.mise-gopls = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
