@@ -12,7 +12,7 @@ Lix (Nix)、nix-darwin、Home Manager で環境を管理し、言語ランタイ
 - `config/` — 配置対象の設定ファイル群（zellij、worktrunk、claude、agent-skills 等）
 - `secrets/secrets.yaml` — age で暗号化した sops シークレット
 
-安定した CLI ツールは Nix で管理し、言語ランタイムや更新頻度の高い agent 系 CLI（claude-code、codex、oh-my-pi、pi 等）は Nix 管理下の mise（`modules/home/mise.nix`）で管理します。
+安定した CLI ツールは Nix で管理し、言語ランタイムや更新頻度の高い agent 系 CLI（claude-code、codex、pi 等）は Nix 管理下の mise（`modules/home/mise.nix`）で管理します。
 
 ## 変更の適用
 
@@ -98,7 +98,7 @@ ssh-add-github --quiet                  # 追加の進捗診断出力を抑止
 
 ## Agent Skills (APM)
 
-Codex / OMP / Claude Code で共有する agent skills は APM で管理しています。
+Codex / Claude Code で共有する agent skills は APM で管理しています。
 - マニフェスト: `config/agent-skills/apm.yml`
 - ロックファイル: `config/agent-skills/apm.lock.yaml`
 
