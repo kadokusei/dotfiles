@@ -20,7 +20,6 @@
       "raycast"
       "codex-app"
       "t3-code@nightly"
-      "azookey"
       "brave-browser"
       "ghostty"
       "font-moralerspace"
